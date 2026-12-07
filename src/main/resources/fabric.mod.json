@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "valhestlib",
+	"version": "${version}",
+	"name": "Valhest Lib",
+	"description": "Core library for the Valhest mods.",
+	"authors": [
+		"Valhest Team"
+	],
+	"contact": {
+		"homepage": "https://github.com/Valhest/ValhestLib",
+		"sources": "https://github.com/Valhest/ValhestLib",
+		"issues": "https://github.com/Valhest/ValhestLib/issues"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "org.valhest.lib.ValhestLib",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		{
+			"config": "valhestlib.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}

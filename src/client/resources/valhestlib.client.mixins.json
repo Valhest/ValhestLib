@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "org.valhest.lib.mixin.client",
+	"compatibilityLevel": "JAVA_25",
+	"client": [],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

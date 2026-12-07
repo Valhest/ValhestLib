@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "valhestlib-gametest",
+	"version": "${version}",
+	"name": "Valhest Lib Game Tests",
+	"description": "Automated game tests for Valhest Lib.",
+	"authors": [
+		"Valhest Team"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			{
+				"value": "org.valhest.lib.gametest.SmokeTests",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"depends": {
+		"fabric-gametest-api-v1": "*",
+		"valhestlib": "*"
+	}
+}
